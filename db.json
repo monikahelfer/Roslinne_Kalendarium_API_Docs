@@ -1,0 +1,36 @@
+{
+  "plants": [
+    {
+      "id": 1,
+      "species": "Calthea White Fusion",
+      "watering": "often",
+      "waterType": "distill",
+      "fertilizing": "rare",
+      "lastRepoting": "15/04/2020"
+    },
+    {
+      "species": "Calathea Warscewiczii",
+      "watering": "often",
+      "waterType": "distill",
+      "fertilizing": "often",
+      "lastRepoting": "2021-05-01",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "species": "Monstera Deliciosa",
+      "watering": "moderate",
+      "waterType": "tap",
+      "fertilizing": "moderate",
+      "lastRepoting": "2021-05-15"
+    },
+    {
+      "id": 5,
+      "species": "Calathea Misto",
+      "watering": "often",
+      "waterType": "distill",
+      "fertilizing": "rare",
+      "lastRepoting": "2021-05-15"
+    }
+  ]
+}

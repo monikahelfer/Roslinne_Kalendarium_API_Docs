@@ -1,0 +1,20 @@
+@import './mixins.scss';
+@import './variables.scss';
+
+.box{
+    width: 90vw;
+    box-sizing: border-box;
+    padding: 2rem;
+    padding-top: 1rem;
+    margin: 1rem;
+    border: none;
+    border-radius: 3px;
+    background-color: $color-green-dark;
+    box-shadow: 0 10px 6px -6px #777;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    @include desktop{
+        width: 60vw;
+    }
+}

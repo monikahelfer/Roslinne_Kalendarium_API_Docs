@@ -1,0 +1,46 @@
+{
+  "name": "roslinne-kalendarium",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.12.0",
+    "@testing-library/react": "^11.2.6",
+    "@testing-library/user-event": "^12.8.3",
+    "current-week-number": "^1.0.7",
+    "node-sass": "^9.0.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-scripts": "^5.0.1",
+    "web-vitals": "^1.1.1"
+  },
+  "scripts": {
+    "start": "export SET NODE_OPTIONS=--openssl-legacy-provider && react-scripts start",
+    "build": "export SET NODE_OPTIONS=--openssl-legacy-provider && react-scripts build",
+    "test": "react-scripts test",
+    "lint": "eslint .",
+    "eject": "react-scripts eject",
+    "docs": "documentation build 'src/components/API/**/*.js' --shallow -f md --markdown-toc false -o docs/API-Functions.md 2>/dev/null && documentation build 'src/components/{Plant,PlantsList,Notification,PlantsManager}/**/*.js' --shallow -f md --markdown-toc false -o docs/Components.md 2>/dev/null && documentation build 'src/components/{EditPlantForm,NewPlantForm,NewPlant}/**/*.js' --shallow -f md --markdown-toc false -o docs/Forms.md 2>/dev/null"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "documentation": "^14.0.3",
+    "eslint-plugin-react": "^7.33.2"
+  }
+}
